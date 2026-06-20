@@ -1,0 +1,32 @@
+@model TaskManager.Models.LoginViewModel
+
+<h2>Login</h2>
+
+<form asp-action="Login" method="post">
+
+    <div>
+        <label>Username</label>
+        <input asp-for="UserName" />
+    </div>
+
+    <br />
+
+    <div>
+        <label>Password</label>
+        <input asp-for="Password" type="password" />
+    </div>
+
+    <br />
+
+    <button type="submit">
+        Login
+    </button>
+
+    <br />
+    <br />
+
+    <span style="color:red">
+        @ViewBag.Error
+    </span>
+
+</form>

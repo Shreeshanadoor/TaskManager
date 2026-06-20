@@ -1,0 +1,32 @@
+@model TaskManager.Models.TaskItem
+
+<h2>Edit Task</h2>
+
+<form asp-action="Edit" method="post">
+
+    <input asp-for="Id" type="hidden" />
+
+    <div>
+        <label>Task Name</label>
+        <input asp-for="TaskName" readonly class="form-control" />
+    </div>
+
+    <br />
+
+    <div>
+        <label>Status</label>
+
+        <select asp-for="Status" class="form-control">
+            <option>Pending</option>
+            <option>In Progress</option>
+            <option>Completed</option>
+        </select>
+    </div>
+
+    <br />
+
+    <button type="submit" class="btn btn-primary">
+        Update
+    </button>
+
+</form>

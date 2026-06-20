@@ -1,0 +1,47 @@
+@model TaskManager.Models.TaskItem
+
+<h2>Create Task</h2>
+
+<form asp-action="Create" method="post">
+
+    <div>
+        <label>Task Name</label>
+        <input asp-for="TaskName" class="form-control" />
+    </div>
+
+    <br />
+
+    <div>
+        <label>Assigned To</label>
+        <input asp-for="AssignedTo" class="form-control" />
+    </div>
+
+    <br />
+
+    <div>
+        <label>Status</label>
+
+        <select asp-for="Status" class="form-control">
+            <option>Pending</option>
+            <option>In Progress</option>
+            <option>Completed</option>
+        </select>
+    </div>
+
+    <br />
+
+    <div>
+        <label>Due Date</label>
+
+        <input asp-for="DueDate"
+               type="date"
+               class="form-control" />
+    </div>
+
+    <br />
+
+    <button type="submit" class="btn btn-success">
+        Save
+    </button>
+
+</form>
